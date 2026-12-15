@@ -8,5 +8,5 @@ I'm Severin Vire, a first-year engineering student at Monash University. I like 
 
 Please feel free to contact me on:
 
-- [LinkedIn](https://www.linkedin.com/in/severin-vire-001439374/)
+- LinkedIn: [https://www.linkedin.com/in/severin-vire-001439374/?skipRedirect=true](https://www.linkedin.com/in/severin-vire-001439374/?skipRedirect=true)
 - Email: severinvire@gmail.com
