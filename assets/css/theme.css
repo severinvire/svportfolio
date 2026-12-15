@@ -113,7 +113,7 @@ body.dark-mode .theme-toggle {
   align-items: center;
   background: none;
   border: 0;
-  color: #0366d6;
+  color: #444444;
   cursor: pointer;
   z-index: 9999;
 }
@@ -147,4 +147,17 @@ body.dark-mode th {
 
 body.dark-mode table {
   border: 1px solid #555 !important;
+}
+
+/* Wide screens: sidebar pinned near the left edge, content centred.
+   Below 1121px the theme's own layout is used (stacked below 960px). */
+@media screen and (min-width: 1121px) {
+  header,
+  footer {
+    left: 40px;
+  }
+  section {
+    float: none;
+    margin: 0 auto;
+  }
 }
