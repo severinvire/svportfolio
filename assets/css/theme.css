@@ -99,33 +99,31 @@ body.dark-mode ul.downloads a {
   color: #88b4ff !important;
 }
 body.dark-mode .theme-toggle {
-  background: #1a1a1a;
-  color: #e0e0e0;
-  border-color: #88b4ff;
-}
-body.dark-mode .theme-toggle:hover {
-  background: #1a1a1a;
+  color: #dadadb;
 }
 
-/* Toggle button */
+/* Toggle button (sun/moon icon, styled like the engineering log) */
 
 .theme-toggle {
   position: fixed;
   top: 20px;
   left: 20px;
-  padding: 7px 7px;
-  border-radius: 35px;
-  background: white;
-  color: #1a1a1a;
-  border: 1px solid #88b4ff;
+  padding: 0 0.4rem;
+  display: inline-flex;
+  align-items: center;
+  background: none;
+  border: 0;
+  color: #1e1e1e;
   cursor: pointer;
   z-index: 9999;
-  font-family: inherit;
-  font-size: 10px;
-  transition: 0.2s;
 }
-.theme-toggle:hover {
-  background: #e0e0e0;
+
+/* Light mode shows the moon (click for dark); dark mode shows the sun */
+body.dark-mode .theme-toggle .moon {
+  display: none;
+}
+body:not(.dark-mode) .theme-toggle .sun {
+  display: none;
 }
 
 /* Tables in dark mode */
