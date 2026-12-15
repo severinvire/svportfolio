@@ -4,8 +4,8 @@ title: Introduction
 
 ## Introduction
 
-Welcome to my portfolio. This site serves as a showcase of engineering projects and academic work completed during my studies at Monash University.
+Welcome to my portfolio. It's where I keep the engineering projects and academic work from my studies at Monash University.
 
-All content on this site, including text, images, circuit diagrams, code samples, and site design is protected by All Rights Reserved. Where links to external repositories are provided, those projects may be subject to separate licensing terms.
+Everything here is All Rights Reserved. That covers the text, images, circuit diagrams, code samples and the site design. Some projects link out to external repositories, and those may have their own licences.
 
-By accessing this portfolio, you agree to respect the intellectual property rights of the author. Unauthorised copying, reproduction, or submission of this work is strictly prohibited.
+By using this site, you agree to respect that. Please don't copy, reproduce or submit any of this work as your own without permission.
