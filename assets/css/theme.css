@@ -99,7 +99,7 @@ body.dark-mode ul.downloads a {
   color: #88b4ff !important;
 }
 body.dark-mode .theme-toggle {
-  color: #dadadb;
+  color: #777777;
 }
 
 /* Toggle button (sun/moon icon, styled like the engineering log) */
@@ -113,7 +113,7 @@ body.dark-mode .theme-toggle {
   align-items: center;
   background: none;
   border: 0;
-  color: #444444;
+  color: #777777;
   cursor: pointer;
   z-index: 9999;
 }
