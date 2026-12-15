@@ -4,7 +4,7 @@ title: About Me
 
 ## About Me
 
-I'm Severin Vire, a first-year engineering student at Monash University. I like to design, test and build electrical projects. I care more about understanding why something works than getting it to work once.
+I'm Severin Vire, a first-year engineering student at Monash University. I like to design, test and build electrical projects.
 
 Please feel free to contact me on:
 
